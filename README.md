@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 3D-print
 ## Models of spare parts for Mazda 6 GY to print on 3d printer
 
