@@ -21,11 +21,6 @@ module prkno19x115(l=3000){
     cube([l,19,115]);
 }
 
-module man() {
-    translate([100,-1200,1100]) rotate([50,0,0]) scale(v=[12,12,12]) import("/home/hpa/Stažené/gary.stl", convexity=5);
-
-}
-
 module terasa() {
     module podlaha() {
         translate([45,0,0]) hranol45x75();
@@ -125,6 +120,4 @@ module teren() {
 }
 
 terasa();
-//translate([1500,300,75+27]) man();
-
 //translate([-7500+3000+800,-200,0]) teren();
